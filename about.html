@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>من أنا - مدونتي الشخصية</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, sans-serif; }
+        body { background-color: #f8f9fa; color: #333; line-height: 1.6; }
+        nav { background-color: #2c3e50; padding: 15px; text-align: center; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        nav a { color: white; text-decoration: none; margin: 0 15px; font-size: 18px; font-weight: bold; transition: 0.3s; }
+        nav a:hover { color: #3498db; }
+        .container { max-width: 800px; margin: 40px auto; padding: 0 20px; }
+        
+        .card { background: white; padding: 40px; border-radius: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); }
+        h1 { color: #2c3e50; margin-bottom: 20px; border-bottom: 2px solid #3498db; padding-bottom: 10px; display: inline-block; }
+        p { margin-bottom: 15px; color: #555; }
+        
+        .skills { margin-top: 30px; }
+        .skill-tag { background: #e1f0fa; color: #2980b9; padding: 5px 15px; border-radius: 20px; display: inline-block; margin: 5px; font-weight: bold; font-size: 14px; }
+        
+        .img-link { display: inline-block; margin-top: 20px; transition: 0.3s; }
+        .img-link:hover { transform: scale(1.05); }
+        .img-link img { border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+
+        footer { text-align: center; padding: 20px; color: #888; margin-top: 50px; border-top: 1px solid #ddd; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html">الرئيسية</a>
+        <a href="about.html">من أنا</a>
+        <a href="blog.html">المدونة</a>
+    </nav>
+
+    <div class="container">
+        <div class="card">
+            <h1>من أنا؟</h1>
+            <!-- 👇 عدل النص هنا ليتناسب معك -->
+            <p>مرحباً! أنا [اسمك]، شغوف بالتقنية والبرمجة. بدأت رحلتي في عالم الويب لأشارك المعرفة وأبني مشاريع تفيد المجتمع.</p>
+            <p>أؤمن بأن التعلم المستمر هو مفتاح النجاح، وأحب أن أوثق تجاربي هنا في هذه المدونة لأشاركها معكم.</p>
+            
+            <div class="skills">
+                <h3>مهاراتي:</h3>
+                <span class="skill-tag">HTML</span>
+                <span class="skill-tag">CSS</span>
+                <span class="skill-tag">JavaScript</span>
+                <span class="skill-tag">تصميم واجهات</span>
+                <span class="skill-tag">إدارة المحتوى</span>
+            </div>
+
+            <br>
+            <p>زوروا منصتي التفاعلية:</p>
+            <!-- 👇 رابط مخفي على شكل صورة/ملصق -->
+            <a href="https://almsharbash.github.io/gogo1982/" target="_blank" class="img-link">
+                <img src="https://via.placeholder.com/250x80/2ecc71/ffffff?text=اضغط+لزيارة+المنصة" alt="المنصة">
+            </a>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2024 جميع الحقوق محفوظة - مدونتي الشخصية
+    </footer>
+
+</body>
+</html>
